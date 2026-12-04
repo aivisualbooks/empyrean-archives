@@ -67,4 +67,4 @@ const search=document.getElementById('search');if(search)search.addEventListener
 }
 function switchLang(){lang=t('uk','en');put('ea-lang',lang);render()}
 document.getElementById('lang').addEventListener('click',switchLang);document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.go)go(b.dataset.go);else if(b.dataset.entry)openEntry(b.dataset.entry);else if(b.dataset.save)toggleSave(b.dataset.save);else if(b.hasAttribute('data-back')){detail=null;render()}});render();
-</script></body></html>
+</script></body></html><!-- Update assets v2.1 -->
